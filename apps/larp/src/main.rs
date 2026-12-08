@@ -4,7 +4,6 @@
 //! the user's cache directory (outside the repository).
 
 mod agility;
-mod rain_fix;
 mod census;
 mod copyback;
 mod heap_events;
@@ -16,6 +15,7 @@ mod run;
 mod shader;
 mod subrender;
 mod translate;
+mod weather;
 
 use std::path::PathBuf;
 
@@ -330,5 +330,4 @@ pub(crate) fn default_paths(paths: Vec<PathBuf>) -> Result<Vec<PathBuf>> {
     anyhow::ensure!(game.is_some(), "no paths given and LARP_GAME_DIR is not set");
     Ok(game.into_iter().collect())
 }
-
 
