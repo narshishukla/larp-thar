@@ -1,3 +1,9 @@
 /target/
 /logs/
 /game-dir.txt
+
+# Local helper clones, logs, and personal ini backup
+/rain-fix/
+/logs/
+options.local.ini
+game-dir.txt

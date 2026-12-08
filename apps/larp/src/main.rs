@@ -1,9 +1,10 @@
-//! `larp`: the command-line front end.
+﻿//! `larp`: the command-line front end.
 //!
 //! Every command reads the user's own files and writes only to stdout or to
 //! the user's cache directory (outside the repository).
 
 mod agility;
+mod rain_fix;
 mod census;
 mod copyback;
 mod heap_events;
@@ -329,3 +330,5 @@ pub(crate) fn default_paths(paths: Vec<PathBuf>) -> Result<Vec<PathBuf>> {
     anyhow::ensure!(game.is_some(), "no paths given and LARP_GAME_DIR is not set");
     Ok(game.into_iter().collect())
 }
+
+
